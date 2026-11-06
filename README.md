@@ -147,8 +147,14 @@ A SQL Server monitoring framework developed around practical database-administra
 ## GitHub Activity
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sahil-mangla&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahil-mangla&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahil-mangla&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sahil-mangla&theme=default" alt="GitHub statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahil-mangla&theme=github_dark" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sahil-mangla&theme=default" alt="Most used languages" />
+  </picture>
 </div>
 
 ---
